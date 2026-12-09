@@ -1,6 +1,8 @@
 # Mike Paulus
 
-I build revenue systems: enrichment, scoring, routing, signals, and the AI agents that run on top of them. I carried a quota for six years first, so I build for the rep who has to use the thing.
+I build the systems revenue teams run on: enrichment, scoring, routing, signals, and the AI agents that run on top of them. I carried a quota for six years first, at Toast, Dutchie, Sora Partners, GigFinesse and Shipday, so I build for the rep who has to use the thing.
+
+At Shipday, average new MRR per deal on my 7-person team went from $82 to $137 (+67%) the first month we sold with the demo kit I built.
 
 I design the system, then ship it with Claude Code.
 
@@ -14,7 +16,9 @@ I design the system, then ship it with Claude Code.
 
 **[Touch Grass](https://github.com/mikegrowsgreens/touch-grass)** is a Chrome extension that makes you win three mini-games before you can open social media. [Live](https://touchgrass.mikegrowsgreens.com)
 
-### Longer write-up
+### Longer write-ups
+
+[Shipday demo kit](https://mikegrowsgreens.com/work/shipday-ai-demo): the ROI calculator, demo restaurant and walkthrough behind that +67%.
 
 [Nice Work](https://mikegrowsgreens.com/work/nice-work): a GTM signal pipeline pointed at job search. The timing bonus had no cap at first, so a 93 showed up as 103.
 
