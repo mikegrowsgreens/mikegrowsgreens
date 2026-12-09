@@ -20,7 +20,7 @@ I design the system, then ship it with Claude Code.
 
 [Shipday demo kit](https://mikegrowsgreens.com/work/shipday-ai-demo): the ROI calculator, demo restaurant and walkthrough behind that +67%.
 
-[Nice Work](https://mikegrowsgreens.com/work/nice-work): a GTM signal pipeline pointed at job search. The timing bonus had no cap at first, so a 93 showed up as 103.
+[Nice Work](https://mikegrowsgreens.com/work/nice-work): a GTM signal pipeline pointed at job search. The timing bonus had no cap at first, so a 95 showed up as 109.
 
 ### What I work in
 
